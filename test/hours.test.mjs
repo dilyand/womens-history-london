@@ -47,3 +47,9 @@ test("one verdict for the whole tour", () => {
   assert.equal(verdict([open, house], MON).level, "no");
   assert.equal(verdict([open, house], MON, { house: 1 }).level, "ok");
 });
+
+test("a coming closure is only mentioned when it is close", () => {
+  const stop = { closures: [{ from: "2027-08-01", to: "2027-08-05" }] };
+  assert.equal(alertsFor(stop, date(2027, 6, 5)).length, 1);
+  assert.equal(alertsFor(stop, date(2027, 5, 1)).length, 0);
+});

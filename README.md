@@ -45,7 +45,7 @@ Exports: `meta`, `beforeYouGo`, `parts`, `stops`, `finish`, and optionally `them
 | `booking` | `{ time: "14:00", arriveEarly: 15, required: true, url }`. Visitors can change the time |
 | `hours` | `{ "tue-sun": "11:00-19:00", sat: "10:00-13:00, 14:00-17:00" }`. A missing day is closed; `"open"` means no set times |
 | `season` | `{ from: "03-01", to: "11-30" }` |
-| `closures` | `[{ from: "2026-12-01", to: "2027-03-04", reason }]`, or `message` in place of the whole "Closed until …" line. Gone once past |
+| `closures` | `[{ from: "2026-12-01", to: "2027-03-04", reason }]`, or `message` in place of the whole "Closed until …" line. Gone once past; a coming one shows 60 days ahead |
 | `hoursNote` | Always shown |
 | `walkLink: false` | Hides the Google walking directions where they'd mislead |
 | `getThere`, `onArrival`, `context`, `practical` | Paragraphs |
