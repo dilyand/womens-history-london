@@ -1,1 +1,61 @@
-{}
+{
+ "hero": [
+  "Millicent Fawcett statue Parliament Square",
+  "Emmeline Pankhurst statue Victoria Tower Gardens",
+  "suffragette procession London 1908",
+  "Suffragettes Parliament Square"
+ ],
+ "caxton-hall": [
+  "Caxton Hall Westminster",
+  "Caxton Hall Caxton Street"
+ ],
+ "caxton-hall--cax-scroll": [
+  "Suffragette Memorial Christchurch Gardens",
+  "Suffragette scroll sculpture Westminster"
+ ],
+ "pankhurst": [
+  "Emmeline Pankhurst statue Victoria Tower Gardens",
+  "Emmeline and Christabel Pankhurst memorial"
+ ],
+ "pankhurst--pan-badge": [
+  "Pankhurst memorial badge medallion",
+  "Holloway brooch Pankhurst memorial"
+ ],
+ "pankhurst--pan-christabel": [
+  "Christabel Pankhurst medallion memorial"
+ ],
+ "fawcett": [
+  "Millicent Fawcett statue Parliament Square",
+  "Statue of Millicent Fawcett Gillian Wearing"
+ ],
+ "fawcett--faw-plinth": [
+  "Millicent Fawcett statue plinth",
+  "Fawcett statue plinth portraits"
+ ],
+ "ww2-women": [
+  "Monument to the Women of World War II Whitehall"
+ ],
+ "npg": [
+  "National Portrait Gallery London exterior",
+  "National Portrait Gallery St Martin's Place"
+ ],
+ "lunch": [
+  "Aldwych Strand London street",
+  "St Mary le Strand Aldwych pedestrianised"
+ ],
+ "clements-inn": [
+  "Clement's Inn London LSE",
+  "Pethick-Lawrence House LSE",
+  "Clements Inn Houghton Street"
+ ],
+ "vagina-museum": [
+  "Vagina Museum London",
+  "Vagina Museum Bethnal Green",
+  "Poyser Street arches"
+ ],
+ "feminist-library": [
+  "Feminist Library London",
+  "Sojourner Truth Community Centre",
+  "Sumner Road Peckham"
+ ]
+}

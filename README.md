@@ -58,7 +58,7 @@ Arrival is the previous stop's departure plus `travel`. A booked stop starts at 
 
 ## Photos
 
-`scripts/photos/queries.json` holds Commons search terms per photo key (a stop id, `"<stop id>--<item id>"` or `"hero"`). `npm run photos:find`, pick file names into `picks.json`, `npm run photos:download`, write the alt text, then `npm run gen && npm run check`. Needs macOS, `ffmpeg` and Python 3. Don't make AVIFs with `sips`: Firefox can't show them.
+`scripts/photos/queries.json` holds Commons search terms per photo key (a stop id, `"<stop id>--<item id>"` or `"hero"`). `npm run photos:find`, pick file names into `picks.json`, `npm run photos:download`, write the alt text (and set `focus`, a CSS `object-position`, if the crop cuts off what matters), then `npm run gen && npm run check`. Needs macOS, `ffmpeg` and Python 3. Don't make AVIFs with `sips`: Firefox can't show them.
 
 ## By hand
 

@@ -6,7 +6,7 @@
 
 // gen:start (written by scripts/gen.mjs: run `npm run gen`)
 const PREFIX = "womens-history-london";
-const VERSION = "237b34ed4516";
+const VERSION = "c3c41aba2407";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -25,7 +25,20 @@ const APP_FILES = [
   "./icons/icon-180.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png"
+  "./icons/icon-maskable-512.png",
+  "./images/hero.avif",
+  "./images/caxton-hall.avif",
+  "./images/caxton-hall--cax-scroll.avif",
+  "./images/pankhurst.avif",
+  "./images/fawcett.avif",
+  "./images/ww2-women.avif",
+  "./images/npg.avif",
+  "./images/lunch.avif",
+  "./images/clements-inn.avif",
+  "./images/vagina-museum.avif",
+  "./images/feminist-library.avif",
+  "./images/feminist-library--fem-periodicals.avif",
+  "./images/feminist-library--fem-shelves.avif"
 ];
 // gen:end
 const APP_CACHE = `${PREFIX}-app-${VERSION}`;

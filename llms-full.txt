@@ -1,6 +1,6 @@
 # Women's History London: a self-guided walking tour
 
-Source: https://womens-history-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://womens-history-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models.
+Source: https://womens-history-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://womens-history-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
 
 In 1907 women who had no vote held a parliament of their own, a short walk from the real one. This tour starts at that hall and follows what came next.
 

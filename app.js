@@ -165,7 +165,7 @@ function figure(key, { cls = "", eager = false } = {}) {
   if (!p) return "";
   return `<figure class="photo ${cls}">
     <button type="button" class="photo-btn" data-photo="${key}" aria-label="Enlarge photo: ${esc(p.alt)}">
-      <img src="${p.src}" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">
+      <img src="${p.src}" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"${p.focus ? ` style="object-position:${p.focus}"` : ""}>
     </button>
     <figcaption>${credit(p)}</figcaption>
   </figure>`;
