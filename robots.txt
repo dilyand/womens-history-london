@@ -24,4 +24,4 @@ User-agent: Omgilibot
 User-agent: Timpibot
 Disallow: /
 
-Sitemap: https://womens-history-london.vercel.app/sitemap.xml
+Sitemap: https://womens-history-london-gilt.vercel.app/sitemap.xml
