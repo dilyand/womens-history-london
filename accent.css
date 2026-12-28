@@ -1,0 +1,3 @@
+/* Written by scripts/gen.mjs from content/config.js. */
+:root { --accent: #6b2c86; --accent-ink: #592270; --on-accent: #fff; }
+@media (prefers-color-scheme: dark) { :root { --accent: #c99ae3; --accent-ink: #dcb9f0; --on-accent: #1c0728; } }
