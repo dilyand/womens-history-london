@@ -283,7 +283,6 @@ export const stops = [
 export const finish = {
   getThere: [
     "Walk south down Sumner Road, turn left into Commercial Way, then left into Peckham Hill Street. From the stop there, take bus 363 towards Crystal Palace or 63 towards Honor Oak to Peckham Rye Station.",
-    "You can also walk all the way, in about 16 minutes.",
   ],
   travel: 18,
   extensions: null,
