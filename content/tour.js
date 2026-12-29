@@ -151,7 +151,7 @@ export const stops = [
     duration: "45 min", stay: 45, travel: 13, coords: [51.50943, -0.12785], access: "free",
     getThere: [
       "Walk up Whitehall to Trafalgar Square. Keep to the right-hand side of the square, then go up St Martin's Place, with the church of St Martin-in-the-Fields on your right.",
-      "The gallery is on the left, behind the National Gallery. Go in from St Martin's Place, or carry on round to the main entrance at Ross Place, on the north side.",
+      "The gallery is on the left, behind the National Gallery. Carry on round to the main entrance at Ross Place, on the north side.",
     ],
     hours: { "sun-thu": "10:30-18:00", "fri-sat": "10:30-21:00" },
     closures: [{ from: "2027-12-24", to: "2027-12-26" }],
