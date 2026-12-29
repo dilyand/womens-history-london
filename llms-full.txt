@@ -308,7 +308,7 @@ Location: 51.47794, -0.07304
 
 - Walk back to **Bethnal Green** and take the Central line westbound to **Bank**.
 - Change to the Northern line southbound, to **Elephant & Castle**.
-- Walk to the bus stops on New Kent Road. Take bus **363** towards Crystal Palace, or **63** towards Honor Oak, to **St George's Way**.
+- Walk to **stop J** on New Kent Road. Take bus **363** towards Crystal Palace, or **63** towards Honor Oak, to **St George's Way**.
 
 **Getting here**
 

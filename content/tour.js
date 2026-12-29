@@ -249,7 +249,7 @@ export const stops = [
       steps: [
         "Walk back to <strong>Bethnal Green</strong> and take the Central line westbound to <strong>Bank</strong>.",
         "Change to the Northern line southbound, to <strong>Elephant &amp; Castle</strong>.",
-        "Walk to the bus stops on New Kent Road. Take bus <strong>363</strong> towards Crystal Palace, or <strong>63</strong> towards Honor Oak, to <strong>St George's Way</strong>.",
+        "Walk to <strong>stop J</strong> on New Kent Road. Take bus <strong>363</strong> towards Crystal Palace, or <strong>63</strong> towards Honor Oak, to <strong>St George's Way</strong>.",
       ],
       link: { label: "Plan it with TfL", url: "https://tfl.gov.uk/plan-a-journey/" },
     },
