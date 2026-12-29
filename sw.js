@@ -6,7 +6,7 @@
 
 // gen:start (written by scripts/gen.mjs: run `npm run gen`)
 const PREFIX = "womens-history-london";
-const VERSION = "dc0d9291407b";
+const VERSION = "87bf7afdea21";
 const APP_FILES = [
   "./",
   "./index.html",
