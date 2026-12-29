@@ -67,11 +67,11 @@ export const photos = {
     source: "https://commons.wikimedia.org/wiki/File:Entrance_to_Pethick-Lawrence_House,_LSE,_December_2022.jpg",
   },
   "vagina-museum": {
-    src: "images/vagina-museum.avif", w: 1280, h: 914,
-    alt: "Two brick railway arches numbered 275 and 276, with shutters down and the museum's name painted between doors.",
-    author: "Ewan-M", license: "CC BY-SA 4.0",
+    src: "images/vagina-museum.avif", w: 1280, h: 960,
+    alt: "A museum display headed Cleanliness, with orange panels answering myths about hygiene, photographed at one of the museum's earlier homes.",
+    author: "Museumworker123", license: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    source: "https://commons.wikimedia.org/wiki/File:Vagina_Museum,_Bethnal_Green,_E2.jpg",
+    source: "https://commons.wikimedia.org/wiki/File:Exhibition_display_of_%22cleanliness%22_at_the_Vagina_Museum_exhibition_%22Muff_Busters_-_Vagina_Myths_and_How_To_Fight_Them%22.jpg",
   },
   "feminist-library": {
     src: "images/feminist-library.avif", w: 1280, h: 960,
