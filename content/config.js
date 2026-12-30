@@ -3,7 +3,7 @@
 
 export const config = {
   slug: "womens-history-london",             // storage key and cache names come from this
-  site: "https://womens-history-london-gilt.vercel.app", // no trailing slash
+  site: "https://www.womenshistorylondon.uk", // no trailing slash
   port: 4182,                         // one port per tour: saved progress and caches belong to the address
 
   shortName: "Women's History",
@@ -21,6 +21,7 @@ export const config = {
   year: 2026,
   author: "Dilyan Damyanov",
   repo: "https://github.com/dilyand/womens-history-london",
+  reportEmail: "reports@womenshistorylondon.uk", // public: where "Report a problem" sends to
   notAffiliated: "the National Portrait Gallery, LSE, the Vagina Museum, the Feminist Library or any of the places it mentions",
   analytics: true,
   allowWords: [],                     // words the leftover check would otherwise reject

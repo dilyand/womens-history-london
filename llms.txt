@@ -2,22 +2,22 @@
 
 > A free, phone-first guide to women's history in London, from the campaign for the vote to today, with directions, what to look for, background and opening information at each stop. 8 stops from St James's Park station to Peckham Rye station. About 7 hours 15 minutes, including lunch. About 5½ hours if you finish at the Vagina Museum.
 
-Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://womens-history-london-gilt.vercel.app/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
+Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://www.womenshistorylondon.uk/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
 
 ## The tour, in walking order
 
-- [1. Caxton Hall](https://womens-history-london-gilt.vercel.app/stop/caxton-hall/): The Women's Parliament. 15 min
-- [2. Emmeline Pankhurst](https://womens-history-london-gilt.vercel.app/stop/pankhurst/): Victoria Tower Gardens. 15 min
-- [3. Millicent Fawcett](https://womens-history-london-gilt.vercel.app/stop/fawcett/): Parliament Square. 20 min
-- [4. Women of World War II](https://womens-history-london-gilt.vercel.app/stop/ww2-women/): The empty clothes on Whitehall. 10 min
-- [5. National Portrait Gallery](https://womens-history-london-gilt.vercel.app/stop/npg/): Three portraits. 45 min
-- [Lunch around Aldwych](https://womens-history-london-gilt.vercel.app/stop/lunch/): Cafés along the Strand. 45 min
-- [6. Clement's Inn](https://womens-history-london-gilt.vercel.app/stop/clements-inn/): Where the suffragettes had their headquarters. 10 min
-- [7. Vagina Museum](https://womens-history-london-gilt.vercel.app/stop/vagina-museum/): Two railway arches in Bethnal Green. 55 min
-- [8. The Feminist Library](https://womens-history-london-gilt.vercel.app/stop/feminist-library/): Grassroots feminism since 1975. 45 min, optional detour
+- [1. Caxton Hall](https://www.womenshistorylondon.uk/stop/caxton-hall/): The Women's Parliament. 15 min
+- [2. Emmeline Pankhurst](https://www.womenshistorylondon.uk/stop/pankhurst/): Victoria Tower Gardens. 15 min
+- [3. Millicent Fawcett](https://www.womenshistorylondon.uk/stop/fawcett/): Parliament Square. 20 min
+- [4. Women of World War II](https://www.womenshistorylondon.uk/stop/ww2-women/): The empty clothes on Whitehall. 10 min
+- [5. National Portrait Gallery](https://www.womenshistorylondon.uk/stop/npg/): Three portraits. 45 min
+- [Lunch around Aldwych](https://www.womenshistorylondon.uk/stop/lunch/): Cafés along the Strand. 45 min
+- [6. Clement's Inn](https://www.womenshistorylondon.uk/stop/clements-inn/): Where the suffragettes had their headquarters. 10 min
+- [7. Vagina Museum](https://www.womenshistorylondon.uk/stop/vagina-museum/): Two railway arches in Bethnal Green. 55 min
+- [8. The Feminist Library](https://www.womenshistorylondon.uk/stop/feminist-library/): Grassroots feminism since 1975. 45 min, optional detour
 
 ## Optional
 
-- [The whole tour as one Markdown file](https://womens-history-london-gilt.vercel.app/llms-full.txt): every stop, in order, with practical details and sources
-- [Interactive app](https://womens-history-london-gilt.vercel.app/): map, checklist and offline use, for people on the route
+- [The whole tour as one Markdown file](https://www.womenshistorylondon.uk/llms-full.txt): every stop, in order, with practical details and sources
+- [Interactive app](https://www.womenshistorylondon.uk/): map, checklist and offline use, for people on the route
 - [Source code and content on GitHub](https://github.com/dilyand/womens-history-london)

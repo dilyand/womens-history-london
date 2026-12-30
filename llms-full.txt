@@ -1,6 +1,6 @@
 # Women's History London: a self-guided walking tour
 
-Source: https://womens-history-london-gilt.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://womens-history-london-gilt.vercel.app/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
+Source: https://www.womenshistorylondon.uk/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://www.womenshistorylondon.uk/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
 
 In 1907 women who had no vote held a parliament of their own, a short walk from the real one. This tour starts at that hall and follows what came next.
 
@@ -49,7 +49,7 @@ The hall, the statues and the seat of power they were aimed at.
 
 ### 1. Caxton Hall: The Women's Parliament
 
-URL: https://womens-history-london-gilt.vercel.app/stop/caxton-hall/
+URL: https://www.womenshistorylondon.uk/stop/caxton-hall/
 Time: 15 min · Exterior only
 Location: 51.49858, -0.13505
 
@@ -85,7 +85,7 @@ Sources: [British Listed Buildings: Caxton Hall](https://britishlistedbuildings.
 
 ### 2. Emmeline Pankhurst: Victoria Tower Gardens
 
-URL: https://womens-history-london-gilt.vercel.app/stop/pankhurst/
+URL: https://www.womenshistorylondon.uk/stop/pankhurst/
 Time: 15 min
 Location: 51.49777, -0.1253
 
@@ -117,7 +117,7 @@ Sources: [British Listed Buildings: the Pankhurst memorial](https://britishliste
 
 ### 3. Millicent Fawcett: Parliament Square
 
-URL: https://womens-history-london-gilt.vercel.app/stop/fawcett/
+URL: https://www.womenshistorylondon.uk/stop/fawcett/
 Time: 20 min
 Location: 51.50066, -0.1272
 
@@ -148,7 +148,7 @@ Sources: [Mayor of London: the unveiling](https://www.london.gov.uk/press-releas
 
 ### 4. Women of World War II: The empty clothes on Whitehall
 
-URL: https://womens-history-london-gilt.vercel.app/stop/ww2-women/
+URL: https://www.womenshistorylondon.uk/stop/ww2-women/
 Time: 10 min
 Location: 51.50356, -0.12597
 
@@ -179,7 +179,7 @@ The faces of the campaign, and the place it was run from.
 
 ### 5. National Portrait Gallery: Three portraits
 
-URL: https://womens-history-london-gilt.vercel.app/stop/npg/
+URL: https://www.womenshistorylondon.uk/stop/npg/
 Time: 45 min · Free interior
 Location: 51.50943, -0.12785
 
@@ -213,7 +213,7 @@ Sources: [Mary Wollstonecraft](https://www.npg.org.uk/collections/search/portrai
 
 ### Lunch around Aldwych: Cafés along the Strand
 
-URL: https://womens-history-london-gilt.vercel.app/stop/lunch/
+URL: https://www.womenshistorylondon.uk/stop/lunch/
 Time: 45 min
 Location: 51.513, -0.1175
 
@@ -229,7 +229,7 @@ Leave by about 13:00 to keep to the planned times.
 
 ### 6. Clement's Inn: Where the suffragettes had their headquarters
 
-URL: https://womens-history-london-gilt.vercel.app/stop/clements-inn/
+URL: https://www.womenshistorylondon.uk/stop/clements-inn/
 Time: 10 min · Exterior only
 Location: 51.51367, -0.11512
 
@@ -260,7 +260,7 @@ What came after the vote, in Bethnal Green and Peckham.
 
 ### 7. Vagina Museum: Two railway arches in Bethnal Green
 
-URL: https://womens-history-london-gilt.vercel.app/stop/vagina-museum/
+URL: https://www.womenshistorylondon.uk/stop/vagina-museum/
 Time: 55 min · Free interior
 Location: 51.53036, -0.05704
 
@@ -300,7 +300,7 @@ Sources: [Vagina Museum: visit](https://www.vaginamuseum.co.uk/visit) · [Vagina
 
 ### 8. The Feminist Library: Grassroots feminism since 1975
 
-URL: https://womens-history-london-gilt.vercel.app/stop/feminist-library/
+URL: https://www.womenshistorylondon.uk/stop/feminist-library/
 Time: 45 min · Free interior · optional detour
 Location: 51.47794, -0.07304
 
